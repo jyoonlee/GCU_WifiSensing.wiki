@@ -8,9 +8,8 @@ Welcome to the **GCU_WifiSensing** wiki!
 2. [Sample Code](https://github.com/jyoonlee/GCU_WifiSensing/wiki/SampleCode)
 3. [Demo](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)
 
- [PPT](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)   
- 
-  [Video 1](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)
+[PPT](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)   
+[Video](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)
 
 # Member
 
