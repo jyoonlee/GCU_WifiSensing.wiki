@@ -14,8 +14,8 @@ presentation video
 # Member
 
 * Lee jae-yoon 
-> 2jyoons@naver.com
+  > 2jyoons@naver.com
 * Eun seo-jeong
-> esjeong153@naver.com
+  > esjeong153@naver.com
 * Yeo chan-young
-> ducksdud08@naver.com
+  > ducksdud08@naver.com
