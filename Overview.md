@@ -3,8 +3,11 @@
 
 
 # Reference Info
-* [Linux 802.11n CSI Tool](https://dhalperi.github.io/linux-80211n-csitool/)
+* [Linux 802.11n CSI tool](https://dhalperi.github.io/linux-80211n-csitool/)
+* [Linux 802.11n CSI tool supplementary](https://github.com/lubingxian/Realtime-processing-for-csitool)
 * [Real time processing for CSI Tool](https://github.com/lubingxian/Realtime-processing-for-csitool)
+* [Fair MOT](https://github.com/ifzhang/FairMOT)
+* [BEV mapping](https://medium.com/hal24k-techblog/how-to-track-objects-in-the-real-world-with-tensorflow-sort-and-opencv-a64d9564ccb1)
 
 
 
