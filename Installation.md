@@ -10,6 +10,13 @@
 * MATLAB R2019a
 : https://kr.mathworks.com/products/new_products/release2019a.html
 
+* Wi-Fi
+: Use TL-WDR4300 Wi-Fi with 3 antennas and a total of 30 subcarriers
+* CSI Tool
+- 802.11n CSI Tool
+: Intel Wi-Fi Wireless Link 5300 802.11n MIMO radios, using a custom modified firmware and open source Linux wireless drivers
+
+
 ## Experiment
 * Python 3.8.2 version
 : https://www.python.org/downloads/release/python-382/
