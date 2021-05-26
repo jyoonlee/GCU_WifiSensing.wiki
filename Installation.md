@@ -4,3 +4,6 @@
 ## CSI
 * MATLAB R2019a
 https://kr.mathworks.com/products/new_products/release2019a.html
+
+## experiment
+* Python 3.8.2 
