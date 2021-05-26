@@ -11,9 +11,9 @@
 : https://kr.mathworks.com/products/new_products/release2019a.html
 
 ### Extraction Setting 
-* Intel 5300 NIC
 * Wi-Fi
 : Use TL-WDR4300 Wi-Fi with 3 antennas and a total of 30 subcarriers
+* Intel 5300 NIC
 * CSI Tool
    + 802.11n CSI Tool
 : Intel Wi-Fi Wireless Link 5300 802.11n MIMO radios, using a custom modified firmware and open source Linux wireless drivers
