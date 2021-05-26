@@ -10,9 +10,7 @@
 * MATLAB R2019a
 : https://kr.mathworks.com/products/new_products/release2019a.html
 
-
-
-### setting 
+### Extraction Setting 
 * Wi-Fi
 : Use TL-WDR4300 Wi-Fi with 3 antennas and a total of 30 subcarriers
 * CSI Tool
