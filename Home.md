@@ -4,7 +4,7 @@ Welcome to the **GCU_WifiSensing** wiki!
 
 # Content
 
-1. [Overview]((https://github.com/jyoonlee/GCU_WifiSensing/wiki/Overview)
+1. [Overview](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Overview)
 2. [Sample Code](https://github.com/jyoonlee/GCU_WifiSensing/wiki/SampleCode)
 3. [Demo](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)
 
