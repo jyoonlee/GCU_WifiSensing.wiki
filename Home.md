@@ -5,11 +5,10 @@ Welcome to the **GCU_WifiSensing** wiki!
 # Content
 
 1. [Overview](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Overview)
-2. [Sample Code](https://github.com/jyoonlee/GCU_WifiSensing/wiki/SampleCode)
-3. [Demo](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)
-
-[PPT](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)   
-[Video](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)
+2. [Installation](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Installation)
+3. [Library](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Library)
+4. [Experiment](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Experiment)
+5. [Appendix](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Appendix)
 
 # Member
 
