@@ -4,7 +4,7 @@ Welcome to the **GCU_WifiSensing** wiki!
 
 # Content
 
-***
+**
 1. Overview
 2. Sample Code
 3. Demo
@@ -13,7 +13,7 @@ PPT
 presentation video
 
 # Member
-***
+**
 * Lee jae-yoon 
 > 2jyoons@naver.com
 * Eun seo-jeong
