@@ -16,6 +16,9 @@
 * CSI Tool
    + 802.11n CSI Tool
 : Intel Wi-Fi Wireless Link 5300 802.11n MIMO radios, using a custom modified firmware and open source Linux wireless drivers
+   + Atheros CSI Tool
+: It enables extraction of detailed PHY wireless communication information from the Atheros Wi-Fi NICs, including the Channel State Information (CSI)
+
 
 
 ## Experiment
