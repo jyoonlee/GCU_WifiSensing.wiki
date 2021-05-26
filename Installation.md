@@ -4,6 +4,8 @@
 * Python 3.7.9 version
 
 ## CSI
+* Ubuntu 14.04.6 LTS
+: https://releases.ubuntu.com/14.04/
 * MATLAB R2019a
 : https://kr.mathworks.com/products/new_products/release2019a.html
 
