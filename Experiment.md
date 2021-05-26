@@ -1,6 +1,8 @@
 실험 방법, 추출 동영상, 학습 알고리즘
 ## CSI Extraction 
 **- 먼저 CSI를 받아오기 위한 Matlab을 실행시킵니다. 그 후 802.11n CSI Tool의 Driver를 Upload해줍니다.**
+<img src="https://user-images.githubusercontent.com/64178197/119650662-0a5d7680-be5f-11eb-853e-757f96b654dd.PNG" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+
 ![ex](https://user-images.githubusercontent.com/64178197/119650662-0a5d7680-be5f-11eb-853e-757f96b654dd.PNG)
 
 
