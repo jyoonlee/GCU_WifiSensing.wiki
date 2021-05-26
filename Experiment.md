@@ -6,3 +6,5 @@
 ![d](https://user-images.githubusercontent.com/64178197/119651214-bacb7a80-be5f-11eb-899b-0427e3bd6f83.PNG)
 * 원하는 속도의 ping을 보내어 CSI를 추출합니다.
 ![ex](https://user-images.githubusercontent.com/64178197/119651570-1dbd1180-be60-11eb-8b11-5a6baea47bfb.PNG)
+* CSI 추출 화면은 다음과 같습니다.
+![ex](https://user-images.githubusercontent.com/64178197/119652104-a9cf3900-be60-11eb-89df-57f4f3ce265a.PNG)
