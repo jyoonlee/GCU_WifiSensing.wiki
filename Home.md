@@ -6,7 +6,7 @@ Welcome to the **GCU_WifiSensing** wiki!
 
 1. Overview
 2. Sample Code
-3. Demo
+3. [Demo](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Demo)
 
 PPT
 presentation video
