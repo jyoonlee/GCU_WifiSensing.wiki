@@ -16,7 +16,7 @@
 
 **- 원하는 속도의 ping을 보내어 CSI를 추출합니다.**
 
-<img src="https://user-images.githubusercontent.com/64178197/119651570-1dbd1180-be60-11eb-8b11-5a6baea47bfb.PNG" width="650px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+<img src="https://user-images.githubusercontent.com/64178197/119651570-1dbd1180-be60-11eb-8b11-5a6baea47bfb.PNG" width="750px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 
 
