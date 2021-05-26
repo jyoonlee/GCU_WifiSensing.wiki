@@ -22,3 +22,6 @@
 **- CSI 추출 화면은 다음과 같습니다.**
 
 ![ex](https://user-images.githubusercontent.com/64178197/119652104-a9cf3900-be60-11eb-89df-57f4f3ce265a.PNG)
+
+- 
+![q](https://user-images.githubusercontent.com/64178197/119652761-78a33880-be61-11eb-96f2-9af1347f0106.PNG)
