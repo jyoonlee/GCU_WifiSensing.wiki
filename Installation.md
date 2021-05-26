@@ -1,5 +1,6 @@
 ## MOT
-* Ubuntu 20.04.1 LTS
+* Ubuntu 20.04.1 LTS 
+https://ubuntu.com/download/desktop
 * Python 3.7.9 version
 
 ## CSI
