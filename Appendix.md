@@ -8,6 +8,6 @@ Click on the image below to go to the video
 [![WS4](https://user-images.githubusercontent.com/57625667/119642812-14c74280-be56-11eb-82a8-3525298d3739.png)](https://youtu.be/TJ2FGAqF95E)
 
 ## 3. Bird eyes view mapping (Multi camera)
-[![WS5](https://user-images.githubusercontent.com/57625667/119643288-88694f80-be56-11eb-90dd-c519ed4a5e1f.png)](https://youtu.be/WWkx7nxiQ30)
+[![WS5](https://user-images.githubusercontent.com/57625667/119643532-cebeae80-be56-11eb-929d-b401bcbdc2fc.png)](https://youtu.be/WWkx7nxiQ30)
 
 
