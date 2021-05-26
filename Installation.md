@@ -2,6 +2,7 @@
 * Ubuntu 20.04.1 LTS 
 : https://ubuntu.com/download/desktop
 * Python 3.7.9 version
+: https://www.python.org/downloads/release/python-379/
 
 ## CSI
 * Ubuntu 14.04.6 LTS
