@@ -9,3 +9,4 @@
 
 ## experiment
 * Python 3.8.2 version
+: https://www.python.org/downloads/release/python-382/
