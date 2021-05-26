@@ -1,9 +1,10 @@
 ## MOT
 * Ubuntu 20.04.1 LTS
+* Python 3.7.9 version
 
 ## CSI
 * MATLAB R2019a
 https://kr.mathworks.com/products/new_products/release2019a.html
 
 ## experiment
-* Python 3.8.2 
+* Python 3.8.2 version
