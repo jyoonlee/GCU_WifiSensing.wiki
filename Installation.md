@@ -1,1 +1,6 @@
 ## MOT
+* Ubuntu 20.04.1 LTS
+
+## CSI
+* MATLAB R2019a
+https://kr.mathworks.com/products/new_products/release2019a.html
