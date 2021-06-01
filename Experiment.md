@@ -47,6 +47,6 @@
 
 7. Result (CSI Demo Video) :
 
-![csi_output](https://user-images.githubusercontent.com/49142825/120190195-3a3bbe00-c253-11eb-98af-b8d17e16d04c.gif)
+![csi_output](https://user-images.githubusercontent.com/49142825/120190195-3a3bbe00-c253-11eb-98af-b8d17e16d04c.gif width="650px" height="300px")
 
 ## Random Forest
