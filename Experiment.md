@@ -1,6 +1,6 @@
 실험 방법, 추출 동영상, 학습 알고리즘
 ## CSI Extraction 
-**- 먼저 CSI를 받아오기 위한 Matlab을 실행시킵니다. 그 후 802.11n CSI Tool의 Driver를 Upload해줍니다.**
+
 
 1. Run Matlab to get CSI :
 
@@ -34,6 +34,7 @@
         gcc log_to_server.c -o log_to_server
         sudo ./log_to_server 127.0.0.1 8090
         
+
         [another cmd]
         ping -i 0.2 192.168.1.1
         
