@@ -10,13 +10,13 @@
 
 2. Upload the driver of 802.11n CSI Tool :
 
+        sudo stop network-manager
         sudo modprobe -r iwlwifi mac80211
         sudo modprobe iwlwifi connector_log=0x1
 
 
 3. To extract the CSI, enter the following command :
 
-        sudo stop network-manager
         iw dev
         sudo ip link show wlan0
         sudo ip link set wlan0 up
