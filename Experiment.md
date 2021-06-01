@@ -45,7 +45,7 @@
 6. Extracting the CSI :  
 <img src="https://user-images.githubusercontent.com/64178197/119652761-78a33880-be61-11eb-96f2-9af1347f0106.PNG" width="650px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
-## Result
+7. Result :
 ### CSI Demo Video
 ![csi_output](https://user-images.githubusercontent.com/49142825/120190195-3a3bbe00-c253-11eb-98af-b8d17e16d04c.gif)
 
