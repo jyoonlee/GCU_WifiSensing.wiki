@@ -15,19 +15,18 @@
         sudo modprobe iwlwifi connector_log=0x1
 
 
-3. To extract the CSI, enter the following command :
+3. To extract the CSI, enter the following command(connect Wifi) :
 
         iw dev
         sudo ip link show wlan0
         sudo ip link set wlan0 up
-        sudo ip link show wlan0
         iw wlan0 link
-        sudo iw dev wlan0 connect OpenWrt
+        sudo iw dev wlan0 connect [WiFi name]
         iw wlan0 link
         sudo dhclient wlan0
 
 
-4. Extract the CSI by sending a ping of the desired speed :
+4. Extract the CSI by sending a ping :
 
         cd csi
         cd linux-80211n-csitool-supplementary-master/netlink
@@ -35,7 +34,7 @@
         sudo ./log_to_server 127.0.0.1 8090
         
 
-        [another cmd]
+        [another terminal]
         ping -i 0.2 192.168.1.1
        
 5. Experiment result :
