@@ -12,6 +12,8 @@ In our project, **Fair MOT** and **Linux 802.11n CSI tool** library were used. E
 ### Result(example)
 ![WS10](https://user-images.githubusercontent.com/57625667/120345722-b1e21980-c335-11eb-864c-409724bcb3fc.png)
 
+As for the learning result, the ID of the recognized object and coordinates on the frame where the object is located are output for each frame. We aggregated this information to create a label for the environment in which the CSI was collected.
+
 
 ## Linux 802.11n CSI Tool
 ![WS8](https://user-images.githubusercontent.com/57625667/120342886-2c5d6a00-c333-11eb-85b1-5feb319921da.png)
