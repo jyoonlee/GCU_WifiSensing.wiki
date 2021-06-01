@@ -4,5 +4,7 @@ In our project, **Fair MOT** and **Linux 802.11n CSI tool** library were used. E
 
 
 ## Fair MOT
+![WS7](https://user-images.githubusercontent.com/57625667/120342198-86a9fb00-c332-11eb-9312-bdf4f0940055.png)
+
 
 ## Linux 802.11n CSI Tool
