@@ -22,3 +22,7 @@ As for the learning result, the ID of the recognized object and coordinates on t
 
 ### Result(example)
 ![WS11](https://user-images.githubusercontent.com/57625667/120347209-0a65e680-c337-11eb-8a16-3eb77d444855.png)
+
+The extracted result is like the picture above. Information on a total of 90 channels is collected, and we formed data with 91 columns by **adding the time information at which each CSI was extracted**. The CSI data collected in this way is labeled with the results obtained from the vision data and used for learning.
+
+
