@@ -39,6 +39,7 @@
         ping -i 0.2 192.168.1.1
        
 
+![ex](https://user-images.githubusercontent.com/64178197/120285899-ae7c6d00-c2f8-11eb-8d1b-579966fc123c.PNG)
 
 <img src="https://user-images.githubusercontent.com/64178197/119652761-78a33880-be61-11eb-96f2-9af1347f0106.PNG" width="550px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
