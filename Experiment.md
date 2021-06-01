@@ -46,3 +46,5 @@
 6. Extracting the CSI :  
 <img src="https://user-images.githubusercontent.com/64178197/119652761-78a33880-be61-11eb-96f2-9af1347f0106.PNG" width="650px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
+
+## Random Forest
