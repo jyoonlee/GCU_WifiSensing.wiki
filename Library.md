@@ -20,4 +20,5 @@ As for the learning result, the ID of the recognized object and coordinates on t
 
 **Linux 802.11n CSI Tool** is a library for collecting Wi-Fi CSI data in a Linux environment, and it was used when extracting CSI data in this project. The picture above shows the CSI received by three receiving antennas as a graph, and each color means an antenna. The collected CSI signal consists of a total of 90 channels.
 
+### Result(example)
 ![WS11](https://user-images.githubusercontent.com/57625667/120347209-0a65e680-c337-11eb-8a16-3eb77d444855.png)
