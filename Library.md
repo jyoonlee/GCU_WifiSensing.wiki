@@ -6,7 +6,7 @@ In our project, **Fair MOT** and **Linux 802.11n CSI tool** library were used. E
 ## Fair MOT
 ![WS7](https://user-images.githubusercontent.com/57625667/120342198-86a9fb00-c332-11eb-9312-bdf4f0940055.png)
 
-Fair MOT is a high-performance library for multi-object tracking research. In this project, it was used to track the number and location of people in an indoor space. The above picture is a picture of human object recognition in a video taken on the 1st floor of Gachon University IT building. As you can see in the picture, each person is marked with a bounding box, and you can see how many people there are and where they are in the space where they were filmed.
+**Fair MOT** is a high-performance library for multi-object tracking research. In this project, it was used to track the number and location of people in an indoor space. The above picture is a picture of human object recognition in a video taken on the **1st floor of Gachon University IT building**. As you can see in the picture, each person is marked with a bounding box, and you can see how many people there are and where they are in the space where they were filmed.
 
 
 ## Linux 802.11n CSI Tool
