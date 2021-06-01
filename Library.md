@@ -8,4 +8,4 @@ In our project, **Fair MOT** and **Linux 802.11n CSI tool** library were used. E
 
 
 ## Linux 802.11n CSI Tool
-![WS8](https://user-images.githubusercontent.com/57625667/120342734-089a2400-c333-11eb-9284-1f70e72caab7.png)
+![WS8](https://user-images.githubusercontent.com/57625667/120342886-2c5d6a00-c333-11eb-85b1-5feb319921da.png)
