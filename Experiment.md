@@ -65,6 +65,16 @@
 
 ![code](https://user-images.githubusercontent.com/64178197/120417369-b04a3d00-c399-11eb-8be3-1ff7b3483cd8.PNG)
 
+* The test was conducted with Random Forest and Logistic Regression, and the measurement is accuracy.
 
+* Train data 75%, validation data 25%.
+
+* To improve performance, we reduced the number of columns from 90 to 6 using PCA.
+
+* The parameters of Random Forest were tested after obtaining the optimal parameters via GridSearchCV.
+
+* Logistic Regression was also tested using GridSearchCV to obtain optimal paramters.
+
+* The results of testing :
 
    + 802.11n CSI Tool
