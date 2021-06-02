@@ -51,3 +51,15 @@
 
 
 ## Random Forest
+
+* Run the python file
+        python TrainModel.py
+
+
+* The synchronization of MOT and CSI was timed. 
+After reading the MOT and CSI results files, labels were attached at the same time.
+![code](https://user-images.githubusercontent.com/64178197/120417015-16829000-c399-11eb-9b6c-5834814eafa8.PNG)
+
+
+
+   + 802.11n CSI Tool
