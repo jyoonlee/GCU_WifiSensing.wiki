@@ -59,12 +59,12 @@
 
 * The synchronization of MOT and CSI was timed. After reading the MOT and CSI results files, labels were attached at the same time.
 
-<img src="https://user-images.githubusercontent.com/64178197/120417015-16829000-c399-11eb-9b6c-5834814eafa8.PNG" width="900px" height="150px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+![code](https://user-images.githubusercontent.com/64178197/120432159-7dfa0900-c3b4-11eb-8618-3f4a62c0df9f.PNG)
 
 
 * At this time, there could be an error in the MOT detection, so we looked at the front and back labels and put the frequency and attached the labels. This is to increase the accuracy of synchronization. 
 
-<img src="https://user-images.githubusercontent.com/64178197/120417369-b04a3d00-c399-11eb-8be3-1ff7b3483cd8.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+![code](https://user-images.githubusercontent.com/64178197/120417369-b04a3d00-c399-11eb-8be3-1ff7b3483cd8.PNG)
 
 
 * The test was conducted with Random Forest and Logistic Regression, and the measurement is accuracy.
