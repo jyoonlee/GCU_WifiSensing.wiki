@@ -40,7 +40,7 @@
 5. Experiment result :
 
 
-<img src="https://user-images.githubusercontent.com/64178197/120285899-ae7c6d00-c2f8-11eb-8d1b-579966fc123c.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+<img src="https://user-images.githubusercontent.com/64178197/120285899-ae7c6d00-c2f8-11eb-8d1b-579966fc123c.PNG" width="600px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 6. Extracting the CSI :  
 <img src="https://user-images.githubusercontent.com/64178197/120290991-d0c4b980-c2fd-11eb-894b-0a5b5cdb529e.PNG" width="650px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
