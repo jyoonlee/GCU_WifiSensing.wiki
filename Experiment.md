@@ -47,7 +47,7 @@
 
 7. Result (CSI Demo Video) :
 
-<img src="https://user-images.githubusercontent.com/49142825/120190195-3a3bbe00-c253-11eb-98af-b8d17e16d04c.gif" width="900px" height="200px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+<img src="https://user-images.githubusercontent.com/49142825/120190195-3a3bbe00-c253-11eb-98af-b8d17e16d04c.gif" width="600px" height="400px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 
 ## Random Forest
@@ -59,7 +59,7 @@
 
 * The synchronization of MOT and CSI was timed. After reading the MOT and CSI results files, labels were attached at the same time.
 
-<img src="https://user-images.githubusercontent.com/64178197/120417015-16829000-c399-11eb-9b6c-5834814eafa8.PNG" width="600px" height="200px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+<img src="https://user-images.githubusercontent.com/64178197/120417015-16829000-c399-11eb-9b6c-5834814eafa8.PNG" width="900px" height="150px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 
 * At this time, there could be an error in the MOT detection, so we looked at the front and back labels and put the frequency and attached the labels. This is to increase the accuracy of synchronization. 
