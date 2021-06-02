@@ -64,6 +64,10 @@ After reading the MOT and CSI results files, labels were attached at the same ti
 
 ![code](https://user-images.githubusercontent.com/64178197/120417015-16829000-c399-11eb-9b6c-5834814eafa8.PNG)
 
+* At this time, there could be an error in the MOT detection, so we looked at the front and back labels and put the frequency and attached the labels. This is to increase the accuracy of synchronization. 
+
+![code](https://user-images.githubusercontent.com/64178197/120417369-b04a3d00-c399-11eb-8be3-1ff7b3483cd8.PNG)
+
 
 
    + 802.11n CSI Tool
