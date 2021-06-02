@@ -67,6 +67,8 @@
 
 * The test was conducted with Random Forest and Logistic Regression, and the measurement is accuracy.
 
+![code](https://user-images.githubusercontent.com/64178197/120422526-6a927200-c3a3-11eb-8a25-6c90361368ed.PNG)
+
 * Train data 75%, validation data 25%.
 
 * To improve performance, we reduced the number of columns from 90 to 6 using PCA.
