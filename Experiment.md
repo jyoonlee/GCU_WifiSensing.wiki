@@ -71,12 +71,25 @@
 
 * Train data 75%, validation data 25%.
 
+![code](https://user-images.githubusercontent.com/64178197/120425526-55b8dd00-c3a9-11eb-9080-a957c8fa6cb0.PNG)
+
+
 * To improve performance, we reduced the number of columns from 90 to 6 using PCA.
+
+![code2](https://user-images.githubusercontent.com/64178197/120425579-6ff2bb00-c3a9-11eb-8ccd-81a1f0d9734f.PNG)
+
 
 * The parameters of Random Forest were tested after obtaining the optimal parameters via GridSearchCV.
 
+![code3](https://user-images.githubusercontent.com/64178197/120425665-957fc480-c3a9-11eb-9370-18eb49e034c7.PNG)
+
+
 * Logistic Regression was also tested using GridSearchCV to obtain optimal paramters.
+
+![code4](https://user-images.githubusercontent.com/64178197/120425791-ccee7100-c3a9-11eb-9a28-2153f4268a9e.PNG)
+
 
 * The results of testing :
 
-   + 802.11n CSI Tool
+![result](https://user-images.githubusercontent.com/64178197/120425825-df68aa80-c3a9-11eb-93e9-29bf74692986.png)
+
