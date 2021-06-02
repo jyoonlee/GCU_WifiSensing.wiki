@@ -49,7 +49,7 @@
 <img src="https://user-images.githubusercontent.com/49142825/120190195-3a3bbe00-c253-11eb-98af-b8d17e16d04c.gif" width="600px" height="400px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 
-## synchronization with MOT and CSI
+## Synchronization with MOT and CSI
 
 * Run the python file
 
