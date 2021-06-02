@@ -59,37 +59,43 @@
 
 * The synchronization of MOT and CSI was timed. After reading the MOT and CSI results files, labels were attached at the same time.
 
-![code](https://user-images.githubusercontent.com/64178197/120417015-16829000-c399-11eb-9b6c-5834814eafa8.PNG)
+<img src="https://user-images.githubusercontent.com/64178197/120417015-16829000-c399-11eb-9b6c-5834814eafa8.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+
 
 * At this time, there could be an error in the MOT detection, so we looked at the front and back labels and put the frequency and attached the labels. This is to increase the accuracy of synchronization. 
 
-![code](https://user-images.githubusercontent.com/64178197/120417369-b04a3d00-c399-11eb-8be3-1ff7b3483cd8.PNG)
+<img src="https://user-images.githubusercontent.com/64178197/120417369-b04a3d00-c399-11eb-8be3-1ff7b3483cd8.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+
 
 * The test was conducted with Random Forest and Logistic Regression, and the measurement is accuracy.
 
-![code](https://user-images.githubusercontent.com/64178197/120422526-6a927200-c3a3-11eb-8a25-6c90361368ed.PNG)
+<img src="https://user-images.githubusercontent.com/64178197/120422526-6a927200-c3a3-11eb-8a25-6c90361368ed.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+
 
 * Train data 75%, validation data 25%.
 
-![code](https://user-images.githubusercontent.com/64178197/120425526-55b8dd00-c3a9-11eb-9080-a957c8fa6cb0.PNG)
+<img src="https://user-images.githubusercontent.com/64178197/120425526-55b8dd00-c3a9-11eb-9080-a957c8fa6cb0.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 
 * To improve performance, we reduced the number of columns from 90 to 6 using PCA.
 
-![code2](https://user-images.githubusercontent.com/64178197/120425579-6ff2bb00-c3a9-11eb-8ccd-81a1f0d9734f.PNG)
+<img src="https://user-images.githubusercontent.com/64178197/120425579-6ff2bb00-c3a9-11eb-8ccd-81a1f0d9734f.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 
 * The parameters of Random Forest were tested after obtaining the optimal parameters via GridSearchCV.
 
-![code3](https://user-images.githubusercontent.com/64178197/120425665-957fc480-c3a9-11eb-9370-18eb49e034c7.PNG)
+
+<img src="https://user-images.githubusercontent.com/64178197/120425665-957fc480-c3a9-11eb-9370-18eb49e034c7.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 
 * Logistic Regression was also tested using GridSearchCV to obtain optimal paramters.
 
-![code4](https://user-images.githubusercontent.com/64178197/120425791-ccee7100-c3a9-11eb-9a28-2153f4268a9e.PNG)
+<img src="https://user-images.githubusercontent.com/64178197/120425791-ccee7100-c3a9-11eb-9a28-2153f4268a9e.PNG" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
 
 * The results of testing :
 
-![result](https://user-images.githubusercontent.com/64178197/120425825-df68aa80-c3a9-11eb-93e9-29bf74692986.png)
+<img src="https://user-images.githubusercontent.com/64178197/120425825-df68aa80-c3a9-11eb-93e9-29bf74692986.png" width="400px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+
+
 
