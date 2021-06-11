@@ -1,6 +1,6 @@
 Welcome to the **GCU_WifiSensing** wiki!   
-**Click on the image below** to go to the <U>presentation video</U>
-[![WS](https://user-images.githubusercontent.com/57625667/119626285-007b4980-be46-11eb-9754-6e208341ec19.png)](https://youtu.be/PGUt7y-yDFE)
+Click [this](https://youtu.be/PGUt7y-yDFE) to watch the presentation video
+![WS](https://user-images.githubusercontent.com/57625667/119626285-007b4980-be46-11eb-9754-6e208341ec19.png)(https://youtu.be/PGUt7y-yDFE)
 
 
 # Content
