@@ -11,7 +11,7 @@ Click [<U>this</U>](https://youtu.be/PGUt7y-yDFE) to watch the **presentation vi
 3. [Library](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Library)
 4. [Experiment](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Experiment)
 5. [Appendix](https://github.com/jyoonlee/GCU_WifiSensing/wiki/Appendix)
-6. [PPT](https://drive.google.com/file/d/1FY2PFd0szrcPiX4Tu6p9L2xqQDlfiODY/view?usp=sharing)
+6. [PPT(move to Google drive)](https://drive.google.com/file/d/1FY2PFd0szrcPiX4Tu6p9L2xqQDlfiODY/view?usp=sharing)
 7. [Presentation Video](https://youtu.be/PGUt7y-yDFE)
 
 
